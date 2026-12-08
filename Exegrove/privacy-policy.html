@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Exegrove Privacy Policy</title>
+<meta name="description" content="How Exegrove handles your information: your sermons, notes and ideas stay on your device and in your own iCloud.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+<style>
+  /* Layout: one quiet reading column, a short summary panel, then the policy in plain sections. */
+  :root {
+    --bg: #f6f8f6;
+    --surface: #ffffff;
+    --fg: #1d2620;
+    --muted: #5a675e;
+    --line: #dbe3dd;
+    --accent: #2f6b4a;
+    --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121714; --surface: #1a211c; --fg: #e4ebe6; --muted: #9aa89f; --line: #2b352e; --accent: #7cc49c;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #121714; --surface: #1a211c; --fg: #e4ebe6; --muted: #9aa89f; --line: #2b352e; --accent: #7cc49c;
+    color-scheme: dark;
+  }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  .page {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding-block: 3.5rem 4rem;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: grid;
+    gap: 2.25rem;
+  }
+  header { display: grid; gap: 0.5rem; }
+  .app {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h1, h2 { font-family: var(--font-display); font-weight: 600; text-wrap: balance; margin: 0; }
+  h1 { font-size: clamp(2rem, 6vw, 2.6rem); line-height: 1.15; }
+  h2 { font-size: 1.3rem; line-height: 1.3; }
+  .date { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  p, ul { margin: 0; }
+  ul { padding-left: 1.2rem; display: grid; gap: 0.4rem; }
+  .summary {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 1.25rem 1.4rem;
+    display: grid;
+    gap: 0.75rem;
+  }
+  .summary h2 { font-size: 1.1rem; }
+  section { display: grid; gap: 0.75rem; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  .contact { font-weight: 500; user-select: all; }
+  footer { border-top: 1px solid var(--line); padding-top: 1.25rem; color: var(--muted); font-size: 0.9rem; }
+</style>
+
+<div class="page">
+  <header>
+    <span class="app">Exegrove</span>
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective 6 December 2026</p>
+  </header>
+
+  <div class="summary">
+    <h2>The short version</h2>
+    <ul>
+      <li>Exegrove has no ads, sells nothing about you, and does not track you across other apps or websites.</li>
+      <li>On iPhone and iPad, your sermons, notes, ideas and highlights stay on your device and, if you use iCloud, in your own private iCloud storage. We cannot see them, and the iPhone app collects no usage data.</li>
+      <li>On Android, you can sign in to sync your work through Google Firebase. The Android app also sends anonymous crash reports and app-usage counts to Firebase so we can fix problems. You can turn these reports off in Settings.</li>
+      <li>Voice capture and the writing assistant run entirely on your device.</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2>Who we are</h2>
+    <p>Exegrove is an app for Bible study and sermon preparation, made by Joudie Weekes, an independent developer. In this policy, "we" means the developer of Exegrove and "you" means anyone who uses the app.</p>
+  </section>
+
+  <section>
+    <h2>What we collect</h2>
+    <p><strong>iPhone and iPad:</strong> nothing. The iPhone and iPad app does not ask you to sign in, and it does not send your content or information about how you use the app to us or to anyone else. It contains no analytics, advertising or tracking code.</p>
+    <p><strong>Android:</strong></p>
+    <ul>
+      <li><strong>Crash reports and usage counts.</strong> The Android app uses Google Firebase Crashlytics and Google Analytics for Firebase. When the app crashes, it sends a crash report (the device model, Android version, app version and what the app was doing). It also sends anonymous counts of which screens and features are used, with an app-instance identifier that is not linked to your name. These reports never include your notes, sermons, highlights, prayer requests or what you read. If you are signed in, crash reports carry your account's random user ID so a problem with sync can be traced. You can turn all of this off in Settings → About → "Share Anonymous Usage and Crash Reports".</li>
+      <li><strong>Account and sync (optional).</strong> If you sign in, Exegrove uses Google Firebase Authentication (your email address, or your Google account if you choose Sign in with Google) and stores a copy of your work in Google Cloud Firestore, so it stays the same on your Android devices. Only your account can read that copy. You can use the app without signing in.</li>
+      <li><strong>Google Drive folder (optional).</strong> If you choose a Google Drive folder for backups, Exegrove writes its backup files to that folder in your own Drive. It can see only the files it created.</li>
+    </ul>
+    <p>Google processes this information for us under the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy and security terms</a>. We use it only to run sync, to fix problems and to improve Exegrove. We do not sell it or use it for advertising, and Exegrove does not track you across other apps or websites.</p>
+  </section>
+
+  <section>
+    <h2>Where your content is stored</h2>
+    <p>Everything you write in Exegrove, including ideas, outlines, notebooks, sermons, verse highlights, notes and bookmarks, is stored on your device.</p>
+    <p>On iPhone and iPad, if you are signed in to iCloud, Exegrove keeps a copy in the private iCloud database that belongs to your Apple Account, so your work stays in sync across your iPhone and iPad. This data is stored by Apple under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>. It is private to your Apple Account, and we have no way to read it.</p>
+    <p>On Android, your work is stored on your device and, if you sign in, in your private part of Exegrove's Google Cloud Firestore database, as described above. It is protected so that only your account can read or change it.</p>
+  </section>
+
+  <section>
+    <h2>Microphone and speech recognition</h2>
+    <p>If you use voice capture, Exegrove asks for permission to use your microphone and speech recognition. Your speech is turned into text on your device. Exegrove does not record or keep the audio, and it does not send the audio anywhere. You can turn this permission off at any time in Settings.</p>
+  </section>
+
+  <section>
+    <h2>Writing assistant</h2>
+    <p>Where your device supports it, Exegrove can suggest passages and help with sermon drafts using an on-device model: Apple Intelligence on iPhone and iPad, and Gemini Nano (through Google ML Kit) on supported Android phones. This processing happens on your device, and your text is not sent to us or to any other service.</p>
+  </section>
+
+  <section>
+    <h2>Notifications</h2>
+    <p>If you turn on reminders, Exegrove schedules them on your device. We don't use push notifications to contact you. Exegrove uses iCloud's background updates only to keep your work in sync.</p>
+  </section>
+
+  <section>
+    <h2>Purchases</h2>
+    <p>Exegrove Pro is bought through Apple's App Store on iPhone and iPad, and through Google Play on Android. Apple and Google handle the payment, the free trial and any renewals or cancellations. We never see or store your payment details. Exegrove only receives a confirmation from Apple or Google that Pro is active on your account, and keeps that on your device so Pro stays available when you are offline.</p>
+  </section>
+
+  <section>
+    <h2>Sharing and exporting</h2>
+    <p>When you choose to share, copy or export something, such as a sermon document, slides or an outline, it goes only where you send it. What happens next is covered by the privacy policy of the app or person you shared it with.</p>
+  </section>
+
+  <section>
+    <h2>Beta testing through TestFlight</h2>
+    <p>If you test a beta version through Apple's TestFlight, Apple may share some information with us: your name and email address if you were invited by email, crash reports, basic usage figures such as installs and sessions, and any feedback or screenshots you choose to send. We use this information only to fix problems and improve Exegrove. Apple handles it under the <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a> and the TestFlight terms.</p>
+  </section>
+
+  <section>
+    <h2>Deleting your data</h2>
+    <ul>
+      <li>Delete anything inside Exegrove. Deleted items stay in the app's trash for 30 days so you can restore them, and are then removed.</li>
+      <li>Deleting the app removes the content stored on that device.</li>
+      <li>To remove the iCloud copy, open Settings, tap your name, then iCloud, then Storage (Manage Account Storage), choose Exegrove, and delete its data.</li>
+      <li>On Android, Settings → Sync → Delete Account permanently deletes your account and everything synced to it. Crash reports are kept by Firebase for 90 days, and usage counts for up to 14 months, after which they are deleted.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Children</h2>
+    <p>Exegrove is not directed at children under 13, and it does not knowingly collect personal information from children.</p>
+  </section>
+
+  <section>
+    <h2>Changes to this policy</h2>
+    <p>If we change how Exegrove handles information, we will update this page and its effective date before the change takes effect in the app.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Questions about this policy or your privacy can be sent to <span class="contact">contact@3cdigitalsystems.com</span>.</p>
+  </section>
+
+  <footer>Exegrove · Joudie Weekes</footer>
+</div>

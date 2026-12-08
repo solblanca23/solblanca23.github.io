@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Exegrove Support</title>
+<meta name="description" content="Help and contact for Exegrove, the Bible study app for iPhone, iPad and Android.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+<style>
+  /* Layout: one quiet reading column, a short summary panel, then the policy in plain sections. */
+  :root {
+    --bg: #f6f8f6;
+    --surface: #ffffff;
+    --fg: #1d2620;
+    --muted: #5a675e;
+    --line: #dbe3dd;
+    --accent: #2f6b4a;
+    --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121714; --surface: #1a211c; --fg: #e4ebe6; --muted: #9aa89f; --line: #2b352e; --accent: #7cc49c;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #121714; --surface: #1a211c; --fg: #e4ebe6; --muted: #9aa89f; --line: #2b352e; --accent: #7cc49c;
+    color-scheme: dark;
+  }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  .page {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding-block: 3.5rem 4rem;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: grid;
+    gap: 2.25rem;
+  }
+  header { display: grid; gap: 0.5rem; }
+  .app {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h1, h2 { font-family: var(--font-display); font-weight: 600; text-wrap: balance; margin: 0; }
+  h1 { font-size: clamp(2rem, 6vw, 2.6rem); line-height: 1.15; }
+  h2 { font-size: 1.3rem; line-height: 1.3; }
+  .date { color: var(--muted); font-size: 0.92rem; margin: 0; }
+  p, ul { margin: 0; }
+  ul { padding-left: 1.2rem; display: grid; gap: 0.4rem; }
+  .summary {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 1.25rem 1.4rem;
+    display: grid;
+    gap: 0.75rem;
+  }
+  .summary h2 { font-size: 1.1rem; }
+  section { display: grid; gap: 0.75rem; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  .contact { font-weight: 500; user-select: all; }
+  footer { border-top: 1px solid var(--line); padding-top: 1.25rem; color: var(--muted); font-size: 0.9rem; }
+</style>
+<div class="page">
+  <header>
+    <span class="app">Exegrove</span>
+    <h1>Support</h1>
+    <p class="date">Help for Exegrove on iPhone, iPad and Android</p>
+  </header>
+
+  <div class="summary">
+    <h2>Get in touch</h2>
+    <p>Questions, problems or ideas: email <a class="contact" href="mailto:contact@3cdigitalsystems.com">contact@3cdigitalsystems.com</a>. Please say which device you use and what you were doing when the problem happened.</p>
+  </div>
+
+  <section>
+    <h2>Help inside the app</h2>
+    <p>Every feature is explained, with pictures, in the app's Help guide: open Settings, then Help.</p>
+  </section>
+
+  <section>
+    <h2>Common questions</h2>
+    <ul>
+      <li><strong>Moving to a new phone.</strong> In Settings › Sync &amp; Backup, choose Back Up Everything and save the file. On the new phone, install Exegrove and choose Restore from File. This works between iPhone and Android too.</li>
+      <li><strong>Restoring Exegrove Pro.</strong> Open the Pro screen and tap Restore Purchases, signed in with the Apple Account or Google account you bought it with.</li>
+      <li><strong>Cancelling a subscription.</strong> On iPhone or iPad: Settings › your name › Subscriptions. On Android: Google Play › Payments &amp; subscriptions. Anything you made with Pro stays yours.</li>
+      <li><strong>Sharing with a group.</strong> Use Share Copy on a reading plan, notebook, idea or mind map. The other person opens the file and taps Add; each person gets their own copy.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Privacy</h2>
+    <p>Read how Exegrove handles your information in the <a href="privacy-policy.html">privacy policy</a>.</p>
+  </section>
+
+  <footer>Exegrove · Joudie Weekes</footer>
+</div>
